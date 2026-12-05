@@ -29,9 +29,6 @@ smaller, safer, and more accessible, with a reimagined client UI, a marketplace
 - `routes/` — Laravel routes (`admin.php`, `api-client.php`, `auth.php`, …)
 - `tests/` — PHPUnit tests (`Integration/`, `Unit/`)
 
-**Scope of this fork**: the flagship work is the branding subsystem — logo
-uploads and brand color (rules in §4).
-
 ## 2. Safety constraints (never overridden)
 
 - Do not create, modify, or close GitHub issues or pull requests unless the
