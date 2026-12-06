@@ -8,11 +8,7 @@ instructions where the two conflict. Precedence: **(1)** safety constraints,
 
 **Hydrodactyl** is a fork of the Pterodactyl game-server panel — faster,
 smaller, safer, and more accessible, with a reimagined client UI, a marketplace
-(Modrinth/Hangar/Spiget), and deep branding customization. Two remotes matter:
-
-- `origin` — `itzzjustmateo/hydrodactyl`, this fork (default branch `main`).
-- `upstream` — `BlueprintFramework/hydrodactyl`, the codebase we periodically
-  merge into feature branches (e.g. `git merge upstream/main`).
+(Modrinth/Hangar/Spiget), and deep branding customization.
 
 **Stack**
 
@@ -32,9 +28,6 @@ smaller, safer, and more accessible, with a reimagined client UI, a marketplace
 - `resources/scripts/` — React applications: admin panel and client panel
 - `routes/` — Laravel routes (`admin.php`, `api-client.php`, `auth.php`, …)
 - `tests/` — PHPUnit tests (`Integration/`, `Unit/`)
-
-**Scope of this fork**: the flagship work is the branding subsystem — logo
-uploads and brand color (rules in §4).
 
 ## 2. Safety constraints (never overridden)
 
